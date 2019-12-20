@@ -1,0 +1,3 @@
+Eight or 9 hours flying time, coast-to-coast, about publish-posh interiors with a membership car surroundings in a day plane, and Pullman-fashion berths for night trips. It <a href="https://willbeheal.com/maximum-power-xl/">Maximum Power XL</a> all sounded a long way out, but Hughes become dead severe." Three quad-engine, new-generation airliners had been proposed by way of the three competing aircraft manufacturers at this time: the DC-4E from Douglas, the B-307 Stratoliner from Boeing, and the L-forty four Excalibur from Lockheed, .
+
+https://willbeheal.com/maximum-power-xl/
